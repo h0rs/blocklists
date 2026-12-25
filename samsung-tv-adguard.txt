@@ -1,0 +1,17 @@
+! Title: Samsung TV ads + ACR blocklist
+! Description: Blocks Samsung home-screen ads, viewing-data (ACR) and telemetry. Store, sign-ins, firmware updates, casting and SmartThings keep working.
+! Syntax: AdGuard (adblock style). Each ||domain^ rule also covers its subdomains.
+! Source: aerotizen dns/samsung-ads.txt, safe tier.
+
+! Ad delivery
+||samsungads.com^
+||samsungadhub.com^
+||tvx.adgrx.com^
+||samsungrm.net^
+
+! Automatic content recognition (what's on screen -> targeted ads)
+||samsungacr.com^
+||acr0.samsungcloudsolution.com^
+
+! Usage telemetry
+||gpm.samsungqbe.com^
